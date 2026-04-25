@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pockoyo | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Space+Grotesk:wght@400;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#5f5e5e",
+                        "on-tertiary-container": "#6d74ff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#bfc2ff",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "background": "#f9f9f9",
+                        "inverse-primary": "#c8c6c5",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#b22300",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary-fixed-variant": "#0d00ee",
+                        "on-secondary-container": "#fffbff",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#3d0600",
+                        "on-surface-variant": "#444748",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-tertiary-fixed": "#02006d",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed": "#e0e0ff",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#858383",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-container": "#df2e00",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary-fixed-dim": "#ffb4a3",
+                        "surface-dim": "#dadada",
+                        "outline-variant": "#c4c7c7",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-secondary-fixed-variant": "#8c1900",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#2f3131",
+                        "primary": "#000000",
+                        "primary-container": "#1c1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-surface": "#1a1c1c",
+                        "surface": "#f9f9f9",
+                        "tertiary-container": "#02006d",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-fixed": "#ffdad2",
+                        "outline": "#747878",
+                        "primary-fixed": "#e5e2e1",
+                        "surface-variant": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "grid-gutter": "24px",
+                        "base": "8px",
+                        "container-max": "1440px",
+                        "section-gap": "160px",
+                        "grid-margin": "48px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Epilogue"],
+                        "headline-lg": ["Epilogue"],
+                        "label-caps": ["Space Grotesk"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["120px", { "lineHeight": "110%", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "headline-lg": ["64px", { "lineHeight": "120%", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["14px", { "lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "130%", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary selection:text-white">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white dark:bg-black border-b-2 border-black dark:border-white">
+<nav class="flex justify-between items-center w-full px-12 py-8 max-w-[1440px] mx-auto">
+<div class="text-3xl font-black tracking-tighter text-black dark:text-white font-display-xl">
+                Pockoyo
+            </div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm border-b-4 border-black dark:border-white text-black dark:text-white pb-1 transition-colors duration-150" href="#gallery">WORK</a>
+<a class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm text-zinc-500 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-orange-500 hover:text-white transition-colors duration-150" href="#commissions">COMMISSIONS</a>
+<a class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm text-zinc-500 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-orange-500 hover:text-white transition-colors duration-150" href="#contact">CONTACT</a>
+</div>
+<button class="font-['Epilogue'] font-black uppercase tracking-tighter text-sm bg-black text-white px-6 py-3 scale-100 active:scale-95 duration-75 hover:bg-secondary">
+                GET IN TOUCH
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="nav-target pt-[160px] px-12 max-w-[1440px] mx-auto" data-nav-group="hero">
+<div class="max-w-4xl mx-auto text-center">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Welcome to my portfolio. Explore my work and get in touch for commissions.
+                    </p>
+</div>
+</section>
+<!-- Selected Works Grid -->
+<section class="mt-[160px] px-12 max-w-[1440px] mx-auto mb-[160px]" id="gallery">
+<div class="flex justify-between items-end mb-20 border-b-2 border-black pb-8">
+<h2 class="font-headline-lg text-headline-lg uppercase">Selected Works</h2>
+<a class="font-label-caps text-label-caps uppercase hover:text-secondary transition-colors" href="#">View All Archive →</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-x-grid-gutter gap-y-32">
+<!-- Project 01 -->
+<div class="nav-target md:col-span-7 group cursor-crosshair" data-nav-col="1" data-nav-group="works" data-nav-row="1">
+<div class="relative mb-6 overflow-hidden">
+<div class="absolute -inset-2 bg-secondary opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
+<img class="relative w-full aspect-[4/5] object-cover grayscale group-hover:grayscale-0 transition-all duration-500 z-10" src="ASSETS/IMG_7642.JPG"/>
+<div class="absolute top-6 left-6 z-20">
+<span class="bg-black text-white px-4 py-2 font-label-caps text-label-caps">ILLUSTRATION</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">Soft Gaze</h3>
+</div>
+<span class="font-headline-md text-headline-md text-outline">01</span>
+</div>
+</div>
+<!-- Project 02 -->
+<div class="nav-target md:col-span-4 md:col-start-9 md:pt-40 group cursor-crosshair" data-nav-col="2" data-nav-group="works" data-nav-row="1">
+<div class="relative mb-6 overflow-hidden">
+<div class="absolute -inset-2 bg-secondary opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
+<img class="relative w-full aspect-square object-cover grayscale group-hover:grayscale-0 transition-all duration-500 z-10" src="ASSETS/IMG_7644.JPG"/>
+<div class="absolute top-6 left-6 z-20">
+<span class="bg-black text-white px-4 py-2 font-label-caps text-label-caps">CHARACTER</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">Character Pop</h3>
+</div>
+<span class="font-headline-md text-headline-md text-outline">02</span>
+</div>
+</div>
+<!-- Project 03 -->
+<div class="nav-target md:col-span-5 group cursor-crosshair" data-nav-col="1" data-nav-group="works" data-nav-row="2">
+<div class="relative mb-6 overflow-hidden">
+<div class="absolute -inset-2 bg-secondary opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
+<img class="relative w-full aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-500 z-10" src="ASSETS/IMG_7645.JPG"/>
+<div class="absolute top-6 left-6 z-20">
+<span class="bg-black text-white px-4 py-2 font-label-caps text-label-caps">SKETCHBOOK</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">Sketch Study</h3>
+</div>
+<span class="font-headline-md text-headline-md text-outline">03</span>
+</div>
+</div>
+<!-- Project 04 -->
+<div class="nav-target md:col-span-6 md:col-start-7 group cursor-crosshair" data-nav-col="2" data-nav-group="works" data-nav-row="2">
+<div class="relative mb-6 overflow-hidden">
+<div class="absolute -inset-2 bg-secondary opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
+<img class="relative w-full aspect-[16/10] object-cover grayscale group-hover:grayscale-0 transition-all duration-500 z-10" src="ASSETS/IMG_7643.JPG"/>
+<div class="absolute top-6 left-6 z-20">
+<span class="bg-black text-white px-4 py-2 font-label-caps text-label-caps">CONCEPT ART</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-2">Light Burst</h3>
+</div>
+<span class="font-headline-md text-headline-md text-outline">04</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Commissions Section -->
+<section class="nav-target px-12 max-w-[1440px] mx-auto py-24" id="commissions" data-nav-group="commissions">
+<div class="max-w-3xl">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-8">Commissions</h2>
+<div class="space-y-8">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-4 text-secondary">Information</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-4">I accept personal commissions only, as I'm just a beginner and it's my first time opening my own commissions.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-4">Commissions will take 2-4 days, depending on how busy my schedule is. :)</p>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-4 text-secondary">I Will Draw</h3>
+<ul class="font-body-lg text-body-lg text-on-surface-variant space-y-2">
+<li>✔ Fanarts of any characters of your choice</li>
+<li>✔ Couple drawings (There will be extra charge on this depending what type of shot)</li>
+<li>✔ OC's</li>
+<li>✔ Self-Portraits</li>
+<li>✔ Chibis</li>
+<li>✔ Pets</li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-4 text-secondary">I Won't Draw</h3>
+<ul class="font-body-lg text-body-lg text-on-surface-variant space-y-2">
+<li>✘ NSFW</li>
+<li>✘ Furries</li>
+<li>✘ Complex/Intense Backgrounds</li>
+<li>✘ Gore</li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-4 text-secondary">Payment</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-2">♡ Paypal or Gcash only</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">♡ I accept full payment before I start.</p>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-8 text-secondary">Pricing & Samples</h3>
+<div class="space-y-12">
+<!-- Headshot -->
+<div class="border-l-4 border-secondary pl-8 pb-8">
+<h4 class="font-headline-md text-headline-md uppercase mb-2">Headshot</h4>
+<p class="font-body-lg text-body-lg text-secondary mb-2">$14 / PHP500</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Headshots are from chest to upwards, they are focused on the characters faces and expressions.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-headshot-1.jpg" alt="Headshot Sample 1" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-headshot-2.jpg" alt="Headshot Sample 2" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-headshot-3.jpg" alt="Headshot Sample 3" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-headshot-4.jpg" alt="Headshot Sample 4" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+</div>
+</div>
+<!-- Bust -->
+<div class="border-l-4 border-secondary pl-8 pb-8">
+<h4 class="font-headline-md text-headline-md uppercase mb-2">Bust</h4>
+<p class="font-body-lg text-body-lg text-secondary mb-2">$16 / PHP600</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Busts are normally from hips upwards, or it usually focuses on the characters body or interesting perspectives. These come with a simple background.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-bust-1.jpg" alt="Bust Sample 1" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-bust-2.jpg" alt="Bust Sample 2" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-bust-3.jpg" alt="Bust Sample 3" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+<div class="flex items-center justify-center">
+<img src="ASSETS/sample-bust-4.jpg" alt="Bust Sample 4" class="w-full h-48 object-cover border-2 border-outline rounded">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 border-t-2 border-secondary pt-8">
+<h3 class="font-headline-md text-headline-md uppercase mb-6 text-secondary">Commission Request Form</h3>
+<form id="commissionForm" class="space-y-6">
+<div>
+<label class="block font-body-lg text-body-lg mb-2">Your Name</label>
+<input type="text" id="name" name="name" required class="w-full px-4 py-3 border-2 border-outline bg-surface-container focus:outline-none focus:border-secondary" placeholder="Enter your name">
+</div>
+<div>
+<label class="block font-body-lg text-body-lg mb-2">Email Address</label>
+<input type="email" id="email" name="email" required class="w-full px-4 py-3 border-2 border-outline bg-surface-container focus:outline-none focus:border-secondary" placeholder="your.email@example.com">
+</div>
+<div>
+<label class="block font-body-lg text-body-lg mb-2">Service</label>
+<select id="service" name="service" required class="w-full px-4 py-3 border-2 border-outline bg-surface-container focus:outline-none focus:border-secondary">
+<option value="">Select a service</option>
+<option value="Headshot">Headshot - $14 / PHP500</option>
+<option value="Bust">Bust - $16 / PHP600</option>
+</select>
+</div>
+<button type="submit" class="w-full px-6 py-3 bg-black text-white font-['Epilogue'] font-bold uppercase hover:bg-secondary transition-colors">
+Submit Commission Request
+</button>
+</form>
+<div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border-l-4 border-green-500">
+<h4 class="font-bold text-green-900 mb-2">Commission Request Submitted!</h4>
+<p id="gcashCode" class="font-body-lg text-green-900 mb-2"></p>
+<p class="font-body-md text-green-800">Please check your email for confirmation.</p>
+</div>
+<div id="errorMessage" class="hidden mt-6 p-4 bg-red-100 border-l-4 border-red-500">
+<p id="errorText" class="font-body-lg text-red-900"></p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-black border-t-2 border-black dark:border-white" id="contact">
+<div class="px-12 py-24 w-full max-w-[1440px] mx-auto">
+<div class="space-y-8">
+<h3 class="font-headline-md text-headline-md uppercase">Commission Info</h3>
+<div class="space-y-4">
+<p class="font-body-lg text-body-lg text-on-surface-variant"><strong>Email:</strong> <a href="mailto:pokiemonpuppy22@gmail.com" class="text-secondary hover:underline">pokiemonpuppy22@gmail.com</a></p>
+<p class="font-body-lg text-body-lg text-on-surface-variant"><strong>Fill in the form or email to commission me</strong></p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    const API_URL = 'http://localhost:5000';
+
+    document.getElementById('commissionForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const service = document.getElementById('service').value;
+        
+        const successMsg = document.getElementById('successMessage');
+        const errorMsg = document.getElementById('errorMessage');
+        
+        successMsg.classList.add('hidden');
+        errorMsg.classList.add('hidden');
+        
+        try {
+            const response = await fetch(`${API_URL}/api/commission`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ name, email, service })
+            });
+            
+            const data = await response.json();
+            
+            if (response.ok) {
+                document.getElementById('commissionForm').reset();
+                document.getElementById('gcashCode').innerHTML = `<strong>GCash Code: ${data.gcash_code}</strong>`;
+                successMsg.classList.remove('hidden');
+            } else {
+                document.getElementById('errorText').textContent = data.error || 'An error occurred';
+                errorMsg.classList.remove('hidden');
+            }
+        } catch (error) {
+            console.error('Error:', error);
+            document.getElementById('errorText').textContent = 'Failed to submit commission. Make sure the backend server is running.';
+            errorMsg.classList.remove('hidden');
+        }
+    });
+</script>
+</body></html>
